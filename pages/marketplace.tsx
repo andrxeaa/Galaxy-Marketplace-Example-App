@@ -28,9 +28,9 @@ export default function Marketplace() {
 {/* Step 1 code block */}
 
   const LDClient = useLDClient();
-  const { storeAttentionCallout, featNewMenu} = useFlags();
+  const { storeAttentionCallout, newMenuFeatures} = useFlags();
 
-  console.log("[LD] featNewMenu:", featNewMenu);
+  console.log("[LD] newMenuFeatures:", newMenuFeatures);
 
   {/* Step 1 code block */}
 
@@ -313,7 +313,7 @@ export default function Marketplace() {
                     />
                   </div>
                   
-                  {featNewMenu && (
+                  {newMenuFeatures && (
                     <div className="mt-4 sm:mt-6 gap-x-2 gap-y-4 sm:gap-y-0 grid grid-cols-3 sm:flex sm:grid-cols-0  ">
                       <Badge className="text-lg border-2 bg-transparent border-gray-500 text-ldlightgray">
                         Accessories
